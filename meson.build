@@ -1,6 +1,6 @@
 project(
   'CwAPI2D',
-  version : '0.0.1',
+  version : '34.151.1',
   license : 'MIT',
   meson_version : '>=0.56.0',
 )

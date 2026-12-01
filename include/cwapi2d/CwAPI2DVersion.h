@@ -15,6 +15,6 @@
 
 namespace CwAPI2D
 {
-  const uint32_t versionMajor = 0; // PQ: Placeholder, not yet released.
-  const uint32_t versionMinor = 0;
+  const uint32_t versionMajor = 2027; // PQ: Do not increment this number without consulting me.
+  const uint32_t versionMinor = 151;  // PQ: Let's try matching the build number +1 manually for now.
 }
